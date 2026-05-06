@@ -1,0 +1,5 @@
+# Cloudflare Pages _redirects file - Super Admin
+# Redirections pour le routing SPA
+
+# Rediriger toutes les routes non-fichiers vers index.html (SPA routing)
+/*    /index.html   200
